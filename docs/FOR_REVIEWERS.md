@@ -115,8 +115,8 @@ Downloadable forecast holdout rows (productId, method, mae, mape): [samples/eval
 | Part | When | Who |
 |---|---|---|
 | Microservices order flow (IAM, Sales, Inventory, Warehouse, Logistics), RabbitMQ events, JWT/RBAC, React UI, QR picking/packing, shipment tracking | FYP, 2024–2025 | Three-person team |
-| Analytics service (demand history, forecast, reorder, anomalies) and its UI integration | Post-FYP, 2025–2026 | Khurshid Khan Ahmadzai |
-| Python experiments, forecast comparison, anomaly evaluation, technical note | Post-FYP, 2026 | Khurshid Khan Ahmadzai |
+| Analytics service (demand history, forecast, reorder, anomalies) and its UI integration | Post-FYP, 5 July – 14 November 2026 | Khurshid Khan Ahmadzai |
+| Python experiments, forecast comparison, anomaly evaluation, technical note | Post-FYP, 2026 (same period) | Khurshid Khan Ahmadzai |
 
 Blockchain and IoT were studied in the FYP report but not implemented.
 
